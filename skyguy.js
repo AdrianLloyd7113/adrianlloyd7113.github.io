@@ -68,7 +68,7 @@ class BadGuy {
 
 //INIT CODE
 
-let dayOne = new Date(2025, 0, 12);
+let dayOne = new Date(2026, 12, 14);
 let currentDate = new Date();
 
 //User Stats
